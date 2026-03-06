@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_gpsonly">OBD2 Tracker</string>
+    <string name="app_name">OBD2 Tracker</string>
+    <string name="status_ready">Ready</string>
+
+    <string name="cd_settings">Settings</string>
+
+    <string name="btn_connect_obd2">CONNECT OBD2 (BLUETOOTH)</string>
+
+    <string name="lbl_speed">Speed</string>
+    <string name="lbl_rpm">RPM</string>
+    <string name="lbl_coolant">Coolant</string>
+    <string name="lbl_intake">Intake</string>
+    <string name="lbl_maf">MAF</string>
+    <string name="lbl_map">MAP</string>
+    <string name="lbl_throttle">Throttle</string>
+    <string name="lbl_timing">Timing</string>
+    <string name="lbl_load">Load</string>
+    <string name="lbl_fuel">Fuel</string>
+
+    <string name="unit_kmh">Km/h</string>
+    <string name="unit_rpm">Rpm</string>
+    <string name="unit_c">°C</string>
+    <string name="unit_gs">g/s</string>
+    <string name="unit_kpa">Kpa</string>
+    <string name="unit_percent">%</string>
+    <string name="unit_degree">°</string>
+
+    <string name="val_dash">--</string>
+</resources>

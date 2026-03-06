@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ===== Default template colors (ต้องมี ไม่งั้น themes.xml จะหาไม่เจอ) ===== -->
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- ===== Premium Bento colors (ของหน้าที่เราทำ) ===== -->
+    <color name="app_bg">#0B0F1A</color>
+    <color name="card_bg">#141A2A</color>
+    <color name="card_stroke">#23304D</color>
+
+    <color name="text_primary">#EAF0FF</color>
+    <color name="text_muted">#9AA6C3</color>
+
+</resources>
